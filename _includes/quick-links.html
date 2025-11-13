@@ -1,0 +1,19 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+<section class="quick-links">
+  <div class="container">
+    <div class="section-heading">
+      <h2>{{ translations.homepage.quick_links_title }}</h2>
+    </div>
+    <div class="quick-links-grid">
+      {% for link in site.data.quick_links %}
+        {% assign url = link.url[lang] %}
+        <article class="card quick-link-card">
+          <p class="icon" aria-hidden="true">{{ link.icon }}</p>
+          <h3><a href="{{ url | relative_url }}">{{ link.title[lang] }}</a></h3>
+          <p>{{ link.description[lang] }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

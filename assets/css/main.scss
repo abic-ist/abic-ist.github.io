@@ -1,0 +1,392 @@
+---
+---
+$primary: {{ site.brand.primary }};
+$secondary: {{ site.brand.secondary }};
+$accent: {{ site.brand.accent }};
+$light: {{ site.brand.light }};
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  color: #1a1a1a;
+  line-height: 1.6;
+  background: #fff;
+}
+
+a {
+  color: $primary;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: min(1200px, 90vw);
+  margin: 0 auto;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: $secondary;
+
+  span {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.8rem;
+  }
+}
+
+.primary-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.primary-nav a {
+  color: $secondary;
+  font-weight: 600;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid transparent;
+
+  &.active {
+    border-color: $primary;
+  }
+}
+
+.language-switcher {
+  border: 1px solid $secondary;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.hero {
+  background: $light;
+  padding: 4rem 0 3rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.hero-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.08);
+
+  .button {
+    display: inline-flex;
+    background: $primary;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+}
+
+.hero-content p {
+  margin-top: 0;
+}
+
+.home-section {
+  padding: 3rem 0;
+
+  &.alt {
+    background: #fafafa;
+  }
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+
+  .link {
+    font-weight: 600;
+  }
+}
+
+.cards-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.04);
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $primary;
+  margin-bottom: 0.3rem;
+}
+
+.lead {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.quick-links {
+  padding: 3rem 0;
+}
+
+.quick-links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.team-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.quick-link-card .icon {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.newsletter {
+  padding: 3rem 0 4rem;
+}
+
+.newsletter-card {
+  background: $secondary;
+  color: #fff;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.contact-newsletter {
+  margin-top: 2rem;
+}
+
+.newsletter-form {
+  display: grid;
+  gap: 1rem;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+  }
+
+  input {
+    margin-top: 0.3rem;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: none;
+  }
+
+  button {
+    background: $accent;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 999px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+}
+
+#subscribeFormWelcome {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  border-radius: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.mailchimp-form {
+  .mergeTable {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .mergeRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    label {
+      font-weight: 600;
+    }
+
+    input,
+    textarea {
+      padding: 0.7rem;
+      border-radius: 0.5rem;
+      border: none;
+    }
+  }
+
+  .field-group {
+    display: flex;
+  }
+
+  .submit_container {
+    margin-top: 0.5rem;
+  }
+
+  .formEmailButton {
+    background: $accent;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 999px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+}
+
+.field-shift {
+  position: absolute;
+  left: -5000px;
+}
+
+.inline-newsletter {
+  h3 {
+    margin-top: 0.4rem;
+  }
+}
+
+.inline-newsletter-form {
+  input {
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    background: #fff;
+  }
+
+  button {
+    justify-self: start;
+  }
+}
+
+.form-hint {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.page-hero {
+  background: $light;
+  padding: 3rem 0 2rem;
+}
+
+.page-body {
+  padding: 2rem 0 4rem;
+}
+
+.article-header {
+  background: $light;
+  padding: 3rem 0 2rem;
+}
+
+.article-content {
+  padding: 2rem 0 3rem;
+}
+
+.meta {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.site-footer {
+  background: $secondary;
+  color: #fff;
+  padding: 2.5rem 0;
+  margin-top: 3rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.footer-email {
+  color: #fff;
+  font-weight: 600;
+}
+
+.footer-social {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+
+  a {
+    color: #fff;
+  }
+}
+
+.button,
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.text-muted {
+  color: #666;
+}
+
+@media (max-width: 720px) {
+  .primary-nav ul {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

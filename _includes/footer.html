@@ -1,0 +1,22 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-callout">{{ translations.contact.headline }}</p>
+      <a class="footer-email" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </div>
+    <div>
+      <p class="footer-label">{{ translations.contact.social_title }}</p>
+      <ul class="footer-social">
+        {% for item in site.social_links %}
+          <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="footer-meta">
+      <p>{{ translations.footer.rights }}</p>
+      <p>{{ translations.footer.powered }}</p>
+    </div>
+  </div>
+</footer>

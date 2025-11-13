@@ -1,0 +1,32 @@
+{% assign current_lang = page.lang | default: site.default_lang %}
+{% assign other_lang = nil %}
+{% for language in site.languages %}
+  {% if language.code != current_lang %}
+    {% assign other_lang = language %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+
+{% if other_lang %}
+  {% assign current_ref = page.ref | default: page.url %}
+  {% assign translated = nil %}
+  {% assign documents = site.pages | concat: site.posts | concat: site.events | concat: site.meetings %}
+  {% for doc in documents %}
+    {% if doc.ref == current_ref and doc.lang == other_lang.code %}
+      {% assign translated = doc %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  {% if translated %}
+    {% assign target_url = translated.url | relative_url %}
+  {% else %}
+    {% if other_lang.code == site.default_lang %}
+      {% assign target_url = "/" | relative_url %}
+    {% else %}
+      {% assign target_url = "/" | append: other_lang.code | append: "/" | relative_url %}
+    {% endif %}
+  {% endif %}
+  <a class="language-switcher" href="{{ target_url }}" lang="{{ other_lang.code }}">
+    {{ other_lang.label }}
+  </a>
+{% endif %}

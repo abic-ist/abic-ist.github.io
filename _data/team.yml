@@ -1,0 +1,15 @@
+- name: "Ana Martins"
+  role:
+    pt: "Coordenadora Geral"
+    en: "General Coordinator"
+  email: "ana.martins@abic.online"
+- name: "Miguel Rocha"
+  role:
+    pt: "Ligação ABIC Nacional"
+    en: "National ABIC Liaison"
+  email: "miguel.rocha@abic.online"
+- name: "Sara Carvalho"
+  role:
+    pt: "Comunicação e Eventos"
+    en: "Communications & Events"
+  email: "sara.carvalho@abic.online"

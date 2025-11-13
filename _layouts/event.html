@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+<article class="article">
+  <header class="article-header">
+    <div class="container">
+      <p class="eyebrow">{{ translations.events.date }} · {{ page.event_date | date: "%d %B %Y" }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="meta">{{ translations.events.location }} · {{ page.location }}</p>
+    </div>
+  </header>
+  <div class="container article-content">
+    {{ content }}
+  </div>
+</article>

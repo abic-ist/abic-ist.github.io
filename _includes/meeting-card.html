@@ -1,0 +1,10 @@
+{% assign lang = include.lang | default: page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+<article class="card meeting-card">
+  <p class="eyebrow">{{ include.meeting.meeting_date | date: "%d %b %Y" }}</p>
+  <h3><a href="{{ include.meeting.url | relative_url }}">{{ include.meeting.title }}</a></h3>
+  {% if include.meeting.attendees %}
+    <p class="meta">{{ translations.meetings.attendees }}: {{ include.meeting.attendees }}</p>
+  {% endif %}
+  <p>{{ include.meeting.summary | strip_html | truncate: 150 }}</p>
+</article>

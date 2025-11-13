@@ -1,0 +1,12 @@
+{% assign lang = include.lang | default: page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+<article class="card event-card">
+  <div>
+    <p class="eyebrow">{{ translations.events.date }} · {{ include.event.event_date | date: "%d %b %Y" }}</p>
+    <h3>
+      <a href="{{ include.event.url | relative_url }}">{{ include.event.title }}</a>
+    </h3>
+    <p class="meta">{{ translations.events.location }} · {{ include.event.location }}</p>
+    <p>{{ include.event.description | strip_html | truncate: 140 }}</p>
+  </div>
+</article>

@@ -1,0 +1,33 @@
+- key: meetings
+  icon: "🗓️"
+  url:
+    pt: "/meetings/"
+    en: "/en/meetings/"
+  title:
+    pt: "Reuniões"
+    en: "Meetings"
+  description:
+    pt: "Consulta atas, decisões e próximas assembleias."
+    en: "Read summaries, decisions, and upcoming assemblies."
+- key: about
+  icon: "🏛️"
+  url:
+    pt: "/about/"
+    en: "/en/about/"
+  title:
+    pt: "Sobre o Núcleo"
+    en: "About the chapter"
+  description:
+    pt: "Conhece a missão, estrutura e ligação à ABIC nacional."
+    en: "Learn about our mission, structure, and link to ABIC."
+- key: contact
+  icon: "🤝"
+  url:
+    pt: "/contact/"
+    en: "/en/contact/"
+  title:
+    pt: "Participa"
+    en: "Get involved"
+  description:
+    pt: "Entra em contacto e junta-te à equipa de representantes."
+    en: "Reach out and join the team of representatives."

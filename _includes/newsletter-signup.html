@@ -1,0 +1,14 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+<section class="newsletter" id="newsletter">
+  <div class="container">
+    <div class="newsletter-card">
+      <div>
+        <p class="eyebrow">{{ translations.homepage.newsletter_title }}</p>
+        <h2>{{ translations.newsletter.title }}</h2>
+        <p>{{ translations.newsletter.description }}</p>
+      </div>
+      {% include newsletter-form.html lang=lang %}
+    </div>
+  </div>
+</section>

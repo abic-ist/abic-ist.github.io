@@ -1,0 +1,14 @@
+{% assign form_lang = include.lang | default: page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[form_lang] %}
+<form action="{{ site.newsletter_form_action }}" method="POST" class="newsletter-form{% if include.class %} {{ include.class }}{% endif %}">
+  <label>
+    <span>{{ translations.newsletter.name_label }}</span>
+    <input type="text" name="name" required>
+  </label>
+  <label>
+    <span>{{ translations.newsletter.email_label }}</span>
+    <input type="email" name="email" required>
+  </label>
+  <input type="hidden" name="language" value="{{ form_lang }}">
+  <button type="submit">{{ translations.newsletter.submit }}</button>
+</form>

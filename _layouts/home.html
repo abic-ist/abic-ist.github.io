@@ -1,0 +1,78 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">{{ translations.homepage.intro_heading }}</p>
+      <h1>{{ page.hero_title }}</h1>
+      <p class="lead">{{ page.hero_intro }}</p>
+      <div class="hero-content">
+        {{ content }}
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="inline-newsletter">
+        <p class="eyebrow">{{ translations.homepage.newsletter_title }}</p>
+        <h3>{{ translations.newsletter.title }}</h3>
+        <p>{{ translations.newsletter.description }}</p>
+        {% include newsletter-form.html lang=lang class="inline-newsletter-form" %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% assign now = site.time | date: '%s' %}
+{% assign raw_events = site.events | where: "lang", lang | sort: "event_date" %}
+{% assign upcoming = "" | split: "" %}
+{% for event in raw_events %}
+  {% assign event_ts = event.event_date | date: '%s' %}
+  {% if event_ts >= now %}
+    {% assign upcoming = upcoming | push: event %}
+  {% endif %}
+{% endfor %}
+
+<section class="home-section">
+  <div class="container section-heading">
+    <div>
+      <p class="eyebrow">{{ translations.homepage.events_title }}</p>
+      <h2>{{ translations.events.upcoming_title }}</h2>
+    </div>
+    <a class="link" href="{% if lang == site.default_lang %}/events/{% else %}/{{ lang }}/events/{% endif %}">{{ translations.actions.view_all_events }}</a>
+  </div>
+  <div class="container cards-grid">
+    {% if upcoming.size > 0 %}
+      {% for event in upcoming limit:3 %}
+        {% include event-card.html event=event lang=lang %}
+      {% endfor %}
+    {% else %}
+      <p class="container text-muted">{{ translations.homepage.events_empty }}</p>
+    {% endif %}
+  </div>
+</section>
+
+{% assign latest_posts = site.posts | where: "lang", lang | sort: "date" | reverse %}
+<section class="home-section alt">
+  <div class="container section-heading">
+    <div>
+      <p class="eyebrow">{{ translations.homepage.news_title }}</p>
+      <h2>{{ translations.news.archive_title }}</h2>
+    </div>
+    <a class="link" href="{% if lang == site.default_lang %}/news/{% else %}/{{ lang }}/news/{% endif %}">{{ translations.actions.view_all_news }}</a>
+  </div>
+  <div class="container cards-grid">
+    {% if latest_posts.size > 0 %}
+      {% for post in latest_posts limit:3 %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    {% else %}
+      <p class="container text-muted">{{ translations.homepage.news_empty }}</p>
+    {% endif %}
+  </div>
+</section>
+
+{% include quick-links.html %}
+{% include newsletter-signup.html %}

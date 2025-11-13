@@ -1,0 +1,87 @@
+title: "Núcleo IST da ABIC"
+email: "nucleo.ist@abic-online.org"
+description: >-
+  Núcleo de doutorandos do Instituto Superior Técnico ligados à Associação dos
+  Bolseiros de Investigação Científica.
+baseurl: ""
+url: ""
+timezone: "Europe/Lisbon"
+permalink: pretty
+
+languages:
+  - code: pt
+    label: "PT"
+    locale: "pt-PT"
+  - code: en
+    label: "EN"
+    locale: "en-US"
+default_lang: pt
+
+brand:
+  primary: "#c1172c"
+  secondary: "#1f2a44"
+  accent: "#ffbc42"
+  light: "#f9f5f5"
+
+contact_email: "nucleo.ist@abic-online.org"
+newsletter_form_action: "https://formspree.io/f/mrgngnvd"
+logo_path: "/assets/images/logo-abicist.svg"
+
+social_links:
+  - name: "Facebook"
+    url: "https://www.facebook.com/abic.online"
+  - name: "Instagram"
+    url: "https://www.instagram.com/abic.abic/"
+
+collections:
+  posts:
+    output: true
+  events:
+    output: true
+    permalink: /events/:name/
+  meetings:
+    output: true
+    permalink: /meetings/:name/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+      lang: pt
+      section: news
+  - scope:
+      path: "_events"
+    values:
+      layout: event
+      lang: pt
+      section: events
+  - scope:
+      path: "_meetings"
+    values:
+      layout: meeting
+      lang: pt
+      section: meetings
+
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile.lock
+  - Gemfile
+  - README.md
+  - node_modules
+  - vendor
+  - .jekyll-cache
+  - _site
+
+markdown: kramdown
+highlighter: rouge

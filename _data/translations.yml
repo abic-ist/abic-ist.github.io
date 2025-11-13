@@ -1,0 +1,115 @@
+pt:
+  nav:
+    home: "Início"
+    events: "Eventos"
+    news: "Notícias"
+    meetings: "Reuniões"
+    about: "Sobre"
+    contact: "Contacto"
+  homepage:
+    intro_heading: "Núcleo IST da ABIC"
+    intro_body: "Representamos os bolseiros de investigação do Instituto Superior Técnico, defendendo melhores condições de trabalho e aproximando a comunidade da ABIC."
+    events_title: "Próximos eventos"
+    events_empty: "Ainda não existem eventos marcados."
+    news_title: "Últimas notícias"
+    news_empty: "Ainda não existem notícias neste idioma."
+    quick_links_title: "Acesso rápido"
+    newsletter_title: "Mantém-te informado"
+    newsletter_body: "Subscreve a newsletter para receberes convocatórias, oportunidades e atualizações do Núcleo IST."
+  events:
+    location: "Local"
+    date: "Data"
+    upcoming_title: "Próximos eventos"
+    archive_title: "Arquivo de eventos"
+  news:
+    archive_title: "Arquivo de notícias"
+  meetings:
+    archive_title: "Atas e reuniões"
+    attendees: "Participantes"
+    key_points: "Pontos-chave"
+  contact:
+    headline: "Queres participar no Núcleo IST da ABIC?"
+    subline: "Contacta-nos e junta-te à equipa!"
+    email_label: "Envia um email para"
+    social_title: "Segue-nos"
+  about:
+    mission_title: "Missão e ligação"
+    team_title: "Equipa"
+  newsletter:
+    title: "Subscreve a newsletter"
+    description: "Recebe novidades sobre eventos, reuniões e campanhas da ABIC IST."
+    name_label: "Nome"
+    email_label: "Email"
+    submit: "Subscrever"
+    success: "Obrigado! Confirma a tua caixa de entrada."
+    welcome_text: "Os dados fornecidos serão utilizados exclusivamente pela ABIC IST para partilha de informações e comunicações relativas às suas atividades."
+    consent_text: "Ao submeter este formulário, consentes o tratamento dos teus dados para este fim, em conformidade com o Regulamento Geral de Proteção de Dados (RGPD)."
+    email_field_label: "Endereço de e-mail"
+    institution_field_label: "Instituto"
+    department_field_label: "Departamento"
+  footer:
+    rights: "Núcleo IST da ABIC. Todos os direitos reservados."
+    powered: "Desenvolvido com Jekyll."
+  actions:
+    view_all_events: "Ver todos os eventos"
+    view_all_news: "Ver todas as notícias"
+    view_all_meetings: "Ver todas as reuniões"
+    view_archive: "Ver arquivo"
+
+en:
+  nav:
+    home: "Home"
+    events: "Events"
+    news: "News"
+    meetings: "Meetings"
+    about: "About"
+    contact: "Contact"
+  homepage:
+    intro_heading: "ABIC IST Network"
+    intro_body: "We represent IST doctoral researchers within ABIC, advocating for better working conditions and connecting the campus community to national initiatives."
+    events_title: "Upcoming events"
+    events_empty: "No events scheduled yet."
+    news_title: "Latest news"
+    news_empty: "No news posts published in this language yet."
+    quick_links_title: "Quick links"
+    newsletter_title: "Stay informed"
+    newsletter_body: "Subscribe to receive invitations, opportunities, and updates from the IST chapter."
+  events:
+    location: "Location"
+    date: "Date"
+    upcoming_title: "Upcoming events"
+    archive_title: "Events archive"
+  news:
+    archive_title: "News archive"
+  meetings:
+    archive_title: "Meeting notes"
+    attendees: "Attendees"
+    key_points: "Key points"
+  contact:
+    headline: "Want to participate in the ABIC IST team?"
+    subline: "Reach out and join us!"
+    email_label: "Send us an email at"
+    social_title: "Follow us"
+  about:
+    mission_title: "Mission & structure"
+    team_title: "Team"
+  newsletter:
+    title: "Subscribe to the newsletter"
+    description: "Get updates about events, meetings, and advocacy campaigns."
+    name_label: "Name"
+    email_label: "Email"
+    submit: "Subscribe"
+    success: "Thanks! Please check your inbox."
+    welcome_text: "The information you provide will be used exclusively by ABIC IST to share updates about our activities."
+    consent_text: "By submitting this form you consent to this processing in line with the General Data Protection Regulation (GDPR)."
+    email_field_label: "Email address"
+    institution_field_label: "Institute"
+    department_field_label: "Department"
+  footer:
+    rights: "ABIC IST Node. All rights reserved."
+    powered: "Powered by Jekyll."
+  actions:
+    view_all_events: "See all events"
+    view_all_news: "See all news"
+    view_all_meetings: "See all meetings"
+    view_archive: "Browse archive"

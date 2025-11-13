@@ -1,0 +1,45 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign translations = site.data.translations[lang] %}
+{% assign prefix = "" %}
+{% if lang != site.default_lang %}
+  {% assign prefix = "/" | append: lang %}
+{% endif %}
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a class="brand" href="{{ prefix | append: "/" | relative_url }}">
+      <img src="{{ site.logo_path | relative_url }}" alt="Logótipo ABIC IST" width="48" height="48">
+      <span>
+        <strong>ABIC IST</strong>
+        <small>Núcleo</small>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <ul>
+        {% assign nav_items = "events,news,meetings,about,contact" | split: "," %}
+        {% for item in nav_items %}
+          {% case item %}
+          {% when "events" %}
+            {% assign path = prefix | append: "/events/" %}
+          {% when "news" %}
+            {% assign path = prefix | append: "/news/" %}
+          {% when "meetings" %}
+            {% assign path = prefix | append: "/meetings/" %}
+          {% when "about" %}
+            {% assign path = prefix | append: "/about/" %}
+          {% when "contact" %}
+            {% assign path = prefix | append: "/contact/" %}
+          {% endcase %}
+          <li>
+            <a href="{{ path | relative_url }}" {% if page.section == item %}class="active"{% endif %}>
+              {{ translations.nav[item] }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      {% include language-switcher.html %}
+    </div>
+  </div>
+</header>
